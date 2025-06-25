@@ -1,0 +1,8 @@
+package com.company.Test.patterns.abstractFactory;
+
+public class WindowsButton implements Button {
+    @Override
+    public void render() {
+        System.out.println("Rendering a Windows Button.");
+    }
+}

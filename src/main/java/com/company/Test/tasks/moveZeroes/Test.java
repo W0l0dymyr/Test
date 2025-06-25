@@ -1,4 +1,4 @@
-package com.company.Test.threads.moveZeroes;
+package com.company.Test.tasks.moveZeroes;
 
 public class Test {
     public static void main(String[] args) {
@@ -8,6 +8,7 @@ public class Test {
             System.out.println(i);
         }
     }
+
 
     static int[] fixedArr(int[] arr){
         int[] newArr= new int[arr.length];

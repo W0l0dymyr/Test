@@ -1,4 +1,4 @@
-package com.company.Test.threads.matrixDiagonalSum;
+package com.company.Test.tasks.matrixDiagonalSum;
 
 public class Test {
     public static void main(String[] args) {
@@ -8,7 +8,12 @@ public class Test {
 
         int[][] mat1 ={{0}};
 
-        System.out.println(sum(mat1));
+        int[][] mat2 = {{1,1,1,1,},
+                        {1,1,1,1},
+                        {1,1,1,1},
+                        {1,1,1,1}};
+
+        System.out.println(sum(mat));
     }
 
    static int sum(int[][] mat) {
